@@ -1,0 +1,89 @@
+ESTRUTURA DOS DADOS
+trimestre                    str
+indicador                    str
+sexo                         str
+valor                    float64
+periodo            period[Q-DEC]
+ano                        int64
+indicador_curto              str
+dtype: object
+
+NULOS POR BASE
+{'serie_sexo': 0, 'cor_raca': 0, 'idade': 0, 'instrucao': 0, 'uf': 0, 'posicao': 0, 'rendimento': 0}
+
+ESTATISTICAS - SERIE POR SEXO
+                                 n  media  mediana  desvio_padrao  minimo  maximo
+indicador_curto       sexo                                                       
+Taxa de desocupação   Homens    44   8.73     9.35           2.52     4.2    12.9
+                      Mulheres  44  12.42    13.60           3.33     6.2    18.5
+                      Total     44  10.35    11.10           2.84     5.1    14.9
+Taxa de informalidade Homens    42  40.64    40.55           0.97    38.1    42.1
+                      Mulheres  42  37.49    37.50           1.29    34.6    39.6
+                      Total     42  39.29    39.20           1.10    36.6    41.0
+
+ESTATISTICAS - COR OU RACA
+                                 n  media  mediana  desvio_padrao  minimo  maximo
+indicador_curto       cor_raca                                                   
+Taxa de desocupação   Branca    44   8.26     8.95           2.31     4.0    12.0
+                      Parda     44  11.89    12.85           3.28     5.9    17.0
+                      Preta     44  12.80    13.75           3.60     6.1    19.4
+                      Total     44  10.35    11.10           2.84     5.1    14.9
+Taxa de informalidade Branca    42  33.15    33.45           1.02    30.9    34.7
+                      Parda     42  45.04    45.45           1.52    41.6    46.9
+                      Preta     42  41.87    41.80           1.20    38.3    43.9
+                      Total     42  39.29    39.20           1.10    36.6    41.0
+
+ESTATISTICAS - RENDIMENTO POR POSICAO
+                n    media  mediana  desvio_padrao  minimo  maximo
+posicao                                                           
+Conta própria  44  2546.84   2450.5         210.13    2359    3088
+Empregado      44  3130.00   3098.0         131.22    2883    3463
+Empregador     44  8220.43   8222.0         494.87    7140    9397
+Total          44  3205.70   3166.5         152.08    2917    3610
+
+DISTRIBUICAO DE VINCULOS (1º trimestre 2026)
+                                  posicao  valor  percentual
+Privado com carteira de trabalho assinada  39167       38.87
+Privado sem carteira de trabalho assinada  13280       13.18
+                    Trabalhador doméstico   5438        5.40
+               Empregado no setor público  12682       12.59
+                               Empregador   4231        4.20
+                            Conta própria  25960       25.76
+
+INFORMALIDADE POR FAIXA ETARIA
+   faixa_etaria  valor
+          Total   37.3
+   14 a 17 anos   72.8
+   18 a 24 anos   39.4
+   25 a 39 anos   33.5
+   40 a 59 anos   35.8
+60 anos ou mais   52.2
+
+INFORMALIDADE POR NIVEL DE INSTRUCAO
+                                   instrucao  valor
+                                       Total   37.3
+    Sem instrução e menos de 1 ano de estudo   70.8
+Ensino fundamental incompleto ou equivalente   62.6
+  Ensino fundamental completo ou equivalente   52.1
+      Ensino médio incompleto ou equivalente   52.2
+        Ensino médio completo ou equivalente   34.3
+   Ensino superior incompleto ou equivalente   27.5
+     Ensino superior completo ou equivalente   19.0
+
+TOP 5 UF INFORMALIDADE
+      uf  valor
+Maranhão   57.6
+    Pará   56.5
+Amazonas   53.2
+   Bahia   50.6
+   Piauí   50.2
+
+MENORES 5 UF INFORMALIDADE
+                uf  valor
+    Santa Catarina   25.4
+  Distrito Federal   28.1
+Mato Grosso do Sul   29.8
+         São Paulo   30.0
+ Rio Grande do Sul   30.2
+
+CORRELACAO INFORMALIDADE X RENDIMENTO: -0.682
